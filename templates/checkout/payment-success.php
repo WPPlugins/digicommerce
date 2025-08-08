@@ -146,7 +146,7 @@ $total = number_format( $total, 2, '.', '' );
 	if ( ! empty( $order_data ) ) {
 		?>
 		<div class="flex flex-col items-center justify-center gap-1 pb-6">
-			<p class="text-2xl sm:text-4xl font-bold text-dark-blue m-0 no-margin">
+			<p class="text-2xl sm:text-4xl text-center font-bold text-dark-blue m-0 mb-4">
 				<?php
 				printf(
 					// translators: %s: customer first name
@@ -295,7 +295,7 @@ $total = number_format( $total, 2, '.', '' );
 			<h2 class="p-4 m-0"><?php esc_html_e( 'Order Details', 'digicommerce' ); ?></h2>
 			<?php
 			// Check if DigiCommerce Pro is active and if we have license information
-			if ( class_exists( 'DigiCommerce_Pro' ) ) :
+			if ( class_exists( 'DigiCommerce_Pro' ) && class_exists( 'DigiCommerce_Pro_License' ) ) :
 				$licenses = DigiCommerce_Pro_License::instance()->get_user_licenses(
 					$order_data['user_id'],
 					array(
