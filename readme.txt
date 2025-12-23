@@ -2,9 +2,9 @@
 Contributors: digihold
 Tags: ecommerce, shop, digital products, appointments, sell online
 Requires at least: 5.8
-Tested up to: 6.8
+Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -289,12 +289,15 @@ Yes, DigiCommerce is optimized for performance even with large product catalogs.
 5. **Pro Addons**: Browse and manage premium extensions for DigiCommerce Pro.
 6. **Product Custom Post Type**: Create and manage digital products with our intuitive interface.
 7. **Single Product Page**: Professional product display optimized for conversions.
-8. **Checkout Page With All Fields**: Checkout with all fields and login form.
-9. **Checkout Page Minimal Fields**: Streamlined, conversion-focused checkout experience.
-10. **Account Page**: Customer account dashboard for managing purchases and downloads.
-11. **Order Details**: Detailed view of individual order information and status.
+8. **Checkout Page Minimal Fields**: Streamlined, conversion-focused checkout experience.
+9. **Account Page**: Customer account dashboard for managing purchases and downloads.
+10. **Order Details**: Detailed view of individual order information and status.
+11. **Checkout Page With All Fields**: Checkout with all fields and login form.
 
 == Changelog ==
+
+= 1.0.5 - December 18, 2025 =
+* Fixed: JavaScript issues.
 
 = 1.0.4 - October 21, 2025 =
 * Fixed: Issue with subscription for DigiCommerce Pro.
